@@ -9,7 +9,7 @@
 
 ## 環境系
 1. LinuxへのRuby and Rails環境導入まとめ
-* rbenv
+** rbenv
 
 
 ## Rails
