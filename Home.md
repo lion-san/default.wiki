@@ -10,12 +10,12 @@
 ## 環境系
 1. LinuxへのRuby and Rails環境導入まとめ
 + rbenvのインストール
-sudo apt-get install rbenv
+ sudo apt-get install rbenv
 
-+ 
++ gitのインストール
+ sudo apt-get install 
+## Railsgit
 
-
-## Rails
 1. sf_hackのテストコードコンプリート
 2. sf_hackのTable Joinコンプリート
 3. sf_hackのAjaxのコンプリート（Groupsボタン)
