@@ -9,10 +9,11 @@
 
 ## 環境系
 1. LinuxへのRuby and Rails環境導入まとめ
-+ rbenvのインストール
+
++ rbenvのインストール \
  sudo apt-get install rbenv
 
-+ gitのインストール
++ gitのインストール \
  sudo apt-get install 
 ## Railsgit
 
