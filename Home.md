@@ -9,7 +9,7 @@
 
 ## 環境系
 1. LinuxへのRuby and Rails環境導入まとめ
-1.1 rbenv
+1. rbenv
 
 
 ## Rails
