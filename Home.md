@@ -10,11 +10,20 @@
 ## 環境系
 1. LinuxへのRuby and Rails環境導入まとめ
 
-+ rbenvのインストール \
++ rbenvのインストール
  sudo apt-get install rbenv
 
-+ gitのインストール \
- sudo apt-get install 
++ rbenv install コマンドのインストール
+$ git clone git://github.com/sstephenson/ruby-build.git
+$ cd ruby-build
+$ sudo ./install.sh
+$ rbenv install 1.9.2-p290
+
++ gitのインストール
+ sudo apt-get install git 
+
+
+
 ## Railsgit
 
 1. sf_hackのテストコードコンプリート
