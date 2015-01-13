@@ -34,6 +34,12 @@ rbenv global 2.0.0-p247
 rbenv rehash
 ruby --versionssl-dev
 
++ railsのインストール
+
++ bundlerのインストール
+$ gem install bundler 
+$ rbenv rehash
+$ bundle -v
 
 
 ## Railsgit
