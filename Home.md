@@ -4,6 +4,8 @@
 
 ## Bootstrap
 
+## jQuery?
+
 ## Rails
 1. sf_hackのテストコードコンプリート
 2. sf_hackのTable Joinコンプリート
