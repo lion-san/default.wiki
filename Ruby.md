@@ -2,10 +2,10 @@
 ## LinuxへのRuby and Rails環境導入まとめ
 
 ## gitのインストール
- `sudo apt-get install git`
+ `$ sudo apt-get install git`
 
 ## rbenvのインストール
- `sudo apt-get install rbenv`
+ `$ sudo apt-get install rbenv`
 
 ## rbenv install コマンドのインストール
 `$ git clone git://github.com/sstephenson/ruby-build.git`
@@ -17,19 +17,19 @@
 `$ rbenv install 1.9.2-p290`
 
 ## OpenSSLをインストールしてあるはずなのにOpenSSLがないんじゃない？って言われてます。 実は足りないのはlibssl-devです。
-`sudo apt-get install libssl-dev`
+`$ sudo apt-get install libssl-dev`
 
 ## PATHの設定
-`export PATH=$HOME/.rbenv/bin:$PATH`
+`$ export PATH=$HOME/.rbenv/bin:$PATH`
 
-`eval "$(rbenv init -)"`
+`$ eval "$(rbenv init -)"`
 
 ## rubyのインストール
-`rbenv global 2.0.0-p247`
+`$ rbenv global 2.0.0-p247`
 
-`rbenv rehash`
+`$ rbenv rehash`
 
-`ruby --versionssl-dev`
+`$ ruby --versionssl-dev`
 
 ## railsのインストール
 
