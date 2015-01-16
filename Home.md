@@ -1,16 +1,14 @@
-# ToDo
+# **ToDo**
 
 # Node.js
-1. ファーストチュートリアルのコンプリート
+## ファーストチュートリアルのコンプリート
 
 # Work
-1. RunMyのProcessをPOST呼び出し
-2. Ruby & RunMy連携(Twilio)
+## 1. RunMyのProcessをPOST呼び出し
+## 2. Ruby & RunMy連携(Twilio)
 ---
 ## 環境系
-1. LinuxへのRuby and Rails環境導入まとめ
-
-
+### 1. LinuxへのRuby and Rails環境導入まとめ
 ### gitのインストール
  `sudo apt-get install git`
 
@@ -25,7 +23,6 @@
 
 ### OpenSSLをインストールしてあるはずなのにOpenSSLがないんじゃない？って言われてます。 実は足りないのはlibssl-devです。
 `sudo apt-get install libssl-dev`
-
 
 ### PATHの設定
 `export PATH=$HOME/.rbenv/bin:$PATH`
