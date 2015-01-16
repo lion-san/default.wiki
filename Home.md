@@ -1,8 +1,5 @@
 # **ToDo**
 
-# Node.js
-## ファーストチュートリアルのコンプリート
-
 # Work
 ## 1. RunMyのProcessをPOST呼び出し
 ## 2. Ruby & RunMy連携(Twilio)
