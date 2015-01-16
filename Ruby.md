@@ -9,8 +9,11 @@
 
 ## rbenv install コマンドのインストール
 `$ git clone git://github.com/sstephenson/ruby-build.git`
+
 `$ cd ruby-build`
+
 `$ sudo ./install.sh`
+
 `$ rbenv install 1.9.2-p290`
 
 ## OpenSSLをインストールしてあるはずなのにOpenSSLがないんじゃない？って言われてます。 実は足りないのはlibssl-devです。
