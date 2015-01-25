@@ -1,4 +1,4 @@
-
+# 
     sudo apt-get install language-pack-ja
 
     export LANG=ja_JP.UTF-8
